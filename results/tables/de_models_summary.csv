@@ -1,0 +1,8 @@
+contrast,model,genes_tested,DEGs_q_lt_0.05,up,down
+AD vs Old,M0 group only,18201,1767,851.0,916.0
+AD vs Old,M1 + neuron score,18201,224,83.0,141.0
+AD vs Old,M2 + series tag,18123,1823,816.0,1007.0
+AD vs Old,M3 + ERCC factor,18201,2446,,
+AD vs Old,M4 + library size,18201,630,284.0,346.0
+Old vs Young,M0 group only,17974,98,6.0,92.0
+Old vs Young,M1 + neuron score,17974,3,3.0,0.0

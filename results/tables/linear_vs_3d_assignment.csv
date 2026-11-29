@@ -1,0 +1,3 @@
+cell,epi_genes,linear_only,both,only_3D,neither,links_where_nearest_gene_differs,epi_links
+neuron,1047,193,80,189,585,404,458
+microglia,1047,211,62,155,619,274,305

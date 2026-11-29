@@ -1,0 +1,14 @@
+# data and large files
+data/raw/
+*.hic
+*.mcool
+*.cool
+*.gz
+*.xlsx
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+# system
+.DS_Store

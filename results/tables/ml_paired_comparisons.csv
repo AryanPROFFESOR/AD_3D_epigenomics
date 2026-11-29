@@ -1,0 +1,9 @@
+comparison,n_chrom,mean_delta_AUROC,CI_low,CI_high,wilcoxon_P,chrom_improved,q_BH
+LR: B vs A0 (add ChIP to baseline),22,-0.0063,-0.0206,0.0078,0.5235,9,0.8376
+"LR: B1 vs A1 (add ChIP, composition-aware)",22,0.0003,-0.0152,0.0139,0.6327,12,0.8436
+LR: A1 vs A0 (composition proxy alone),22,-0.0045,-0.0137,0.0042,0.4245,10,0.8376
+LR: C vs B (add 3D),22,0.0048,-0.0071,0.0196,0.9493,11,1.0000
+RF: B vs A0 (add ChIP to baseline),22,-0.0075,-0.0216,0.0062,0.3369,9,0.8376
+"RF: B1 vs A1 (add ChIP, composition-aware)",22,-0.0095,-0.0153,-0.0036,0.0037,5,0.0147
+RF: A1 vs A0 (composition proxy alone),22,0.1738,0.1556,0.1943,0.0000,22,0.0000
+RF: C vs B (add 3D),22,-0.0017,-0.0126,0.0090,1.0000,13,1.0000

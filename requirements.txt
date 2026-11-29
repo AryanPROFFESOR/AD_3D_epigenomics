@@ -1,0 +1,13 @@
+# Python packages used in the analysis (versions not pinned)
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+openpyxl
+pydeseq2
+cooler
+hic-straw
+pyliftover
+diptest
