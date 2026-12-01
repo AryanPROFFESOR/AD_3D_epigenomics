@@ -68,7 +68,7 @@ Important consequences of what the files contain:
 - The measured neuron fractions from the original study are not included. Neuron content was **estimated from RNA** using marker genes.
 - The contact maps come from **non-AD brain** and other brain regions. They describe typical wiring, not AD-specific wiring.
 
-## 4. What we did
+## 4. What I did
 
 ![Workflow](figures/workflow.png)
 
