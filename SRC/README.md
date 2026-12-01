@@ -22,4 +22,4 @@ The analysis was run as one notebook on Kaggle (CPU only). It had eleven stages,
 | 10 | Chromosome-held-out prediction | `ml_loco_performance.csv`, `ml_paired_comparisons.csv` |
 | 11 | Check list and summary | check-list table |
 
-The notebook in `../notebooks/` shows the output of each stage with the code removed.
+
