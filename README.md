@@ -70,8 +70,6 @@ Important consequences of what the files contain:
 
 ## 4. What I did
 
-![Workflow](figures/workflow.png)
-
 In plain terms:
 
 1. **Checked and repaired the data.** For example, Excel had turned 177 gene names such as `MARCH2` and `SEPT*` into dates; these were restored. Epilepsy gene symbols were matched to the older symbols used in the GEO tables (1,087 of 1,096 matched; 9 non-coding or mitochondrial genes were left out).
